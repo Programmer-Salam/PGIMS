@@ -20,6 +20,9 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ReportingController;
 use App\Http\Controllers\ProductCategoryController;
 
+Route::get('test', function () {
+    return 'PGIMS API working';
+});
 
 // Public routes for registration and login (no auth needed)
 Route::post('register', [AuthController::class, 'register']);
